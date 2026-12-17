@@ -1,0 +1,40 @@
+# Build artifacts
+Debug/
+Release/
+build/
+Middlewares/
+Drivers/
+Tests/
+Tools/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+*.cyclo
+*.list
+
+# IDE local files
+.metadata/
+.vscode/
+*.launch
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
