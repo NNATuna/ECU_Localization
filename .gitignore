@@ -1,0 +1,36 @@
+# STM32 build directories
+Debug/
+Release/
+build/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+*.a
+
+# STM32CubeIDE local files
+.metadata/
+*.launch
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
